@@ -1,0 +1,2 @@
+# datafactorypractice
+AzureDatafactory practice pipelines
